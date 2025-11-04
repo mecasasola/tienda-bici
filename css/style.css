@@ -1,0 +1,86 @@
+.bikeshop-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    padding: 16px 32px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  
+  .logo img {
+    height: 40px;
+  }
+  
+  .navigation ul {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navigation a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  .navigation a:hover {
+    color: #008c4f; /* Un verde tipo bici */
+  }
+  
+  .contact a {
+    color: #008c4f;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  body {
+    margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #f6f6f6; color: #222;
+  }
+  
+  .bikeshop-header, .bikeshop-footer {
+    display: flex; align-items: center; justify-content: space-between;
+    background: #fff; padding: 16px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+  
+  .logo img { height: 80px; }
+  
+  .navigation ul, .bikeshop-footer div {
+    display: flex; gap: 24px; margin: 0; padding: 0;
+    list-style: none;
+  }
+  
+  .navigation a, .bikeshop-footer a {
+    text-decoration: none; color: #222; font-weight: 500; transition: color 0.2s;
+  }
+  .navigation a:hover, .bikeshop-footer a:hover { color: #008c4f; }
+  
+  .contact a { color: #008c4f; font-weight: bold; text-decoration: none; }
+  
+  .main-content { max-width: 1200px; margin: 32px auto; padding: 0 16px; }
+  .hero { padding: 48px 0; background: #e7ffe1; border-radius: 12px; text-align: center; }
+  .hero h1 { margin: 0 0 16px 0; font-size: 2.5em; color: #008c4f; }
+  .hero p { font-size: 1.2em; margin-bottom: 24px; }
+  .btn-principal, .btn-secundario {
+    background: #008c4f; color: #fff; padding: 12px 28px; border-radius: 6px; border: none; cursor: pointer; font-size: 1em; display: inline-block; margin-top: 16px; text-decoration: none; transition: background 0.2s;
+  }
+  .btn-principal:hover, .btn-secundario:hover { background: #005a2a; }
+  .btn-secundario { background: #fff; color: #008c4f; border: 2px solid #008c4f; }
+  .btn-secundario:hover { color: #fff; background: #008c4f; }
+  
+  .featured-bikes { margin-top: 40px; }
+  .featured-bikes h2 { color: #222; font-size: 2em; margin-bottom: 24px; }
+  .bike-list { display: flex; gap: 32px; flex-wrap: wrap; }
+  .bike-card {
+    background: #fff; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 20px; text-align: center; flex: 1; min-width: 250px;
+  }
+  .bike-card img { width: 100%; height: 160px; object-fit: cover; border-radius: 6px; margin-bottom: 12px; }
+  .bike-card h3 { color: #008c4f; margin: 12px 0 8px 0; }
+  .bike-card p { color: #555; margin-bottom: 16px; }
+  
+  .bikeshop-footer { flex-direction: column; gap: 8px; align-items: center; font-size: 0.98em; margin-top: 48px; background: #fff; border-top: 1px solid #ddd;}
+  .footer-social { gap: 12px; }
+  .footer-social a img { height: 24px; transition: transform 0.2s; }
+  
